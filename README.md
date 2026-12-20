@@ -11,6 +11,10 @@
 
 A C++ implementation of a scheduling simulator (very unefficient memory-wise but it's not the point)
 
+## Learn from this project
+
+[docs/LEARNING.md](docs/LEARNING.md): flashcards on Rate Monotonic vs Deadline Monotonic, the Liu & Layland bound, response-time analysis and preemption, with a real run of this simulator.
+
 ## Overview
 
 
